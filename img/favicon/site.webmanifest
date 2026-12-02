@@ -1,6 +1,6 @@
 {
-  "name": "GKStreams",
-  "short_name": "GKStreams",
+  "name": "sportsurge",
+  "short_name": "sportsurge",
   "description": "Watch live sports streams for free. NFL, NBA, MLB, NHL, UFC, Soccer and more.",
   "start_url": "../../",
   "icons": [

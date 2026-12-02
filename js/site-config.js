@@ -1,8 +1,8 @@
 window.GK_SITE = {
   "kind": "main",
-  "brand": "GKStreams",
-  "domain": "https://gkstreams.top",
-  "host": "gkstreams.top",
+  "brand": "sportsurge",
+  "domain": "https://sportsurge.boats",
+  "host": "sportsurge.boats",
   "discord": "https://discord.com/invite/rhzFtTFT",
   "apk": "https://github.com/arkhan66648/VVSTreamsdownload/releases/download/v3.2/VVStreams-3.2.apk",
   "apiBases": [
