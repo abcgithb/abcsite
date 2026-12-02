@@ -10,7 +10,7 @@ window.GK_SITE = {
     "https://reedstreams.to/api",
     "https://reedstreams.st/api"
   ],
-  "watchBase": "https://abcgithb.github.io/abcsite/",
+  "watchBase": "https://asewone11.github.io/dite1/",
   "legacyRoutes": {
     "league/nfl": "/NFL/",
     "league/nba": "/NBA/",
