@@ -6,8 +6,8 @@ window.GK_SITE = {
   "discord": "https://discord.com/invite/rhzFtTFT",
   "apk": "https://github.com/arkhan66648/VVSTreamsdownload/releases/download/v3.2/VVStreams-3.2.apk",
   "apiBases": [
-    "https://api.reedstreams.link/api",
-    "https://reedstreams.to/api",
+    "https://reedstreams.pk",
+    "https://reedstreams.st",
     "https://reedstreams.st/api"
   ],
   "watchBase": "https://asewone11.github.io/dite1/",
